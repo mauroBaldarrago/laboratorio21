@@ -1,0 +1,27 @@
+import json
+
+equipos = [
+    {
+        "nombre": "Tigres",
+        "pais": "Peru",
+        "nivelAtaque": 80,
+        "nivelDefensa": 75
+    },
+    {
+        "nombre": "Leones",
+        "pais": "Chile",
+        "nivelAtaque": 70,
+        "nivelDefensa": 78
+    },
+    {
+        "nombre": "Aguilas",
+        "pais": "Colombia",
+        "nivelAtaque": 85,
+        "nivelDefensa": 70
+    }
+]
+
+cadena_json = json.dumps(equipos, indent=4, ensure_ascii=False)
+
+print("Lista de equipos en formato JSON:\n")
+print(cadena_json)

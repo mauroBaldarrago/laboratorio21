@@ -43,9 +43,9 @@ class Circulo(Figura):
         return 2 * math.pi * self.radio
 
 
-rectangulo = Rectangulo(4, 6)
+rectangulo = Rectangulo(5, 3)
 triangulo = Triangulo(3, 4, 5)
-circulo = Circulo(2)
+circulo = Circulo(2.5)
 
 figuras = [rectangulo, triangulo, circulo]
 
